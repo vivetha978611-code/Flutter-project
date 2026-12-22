@@ -6,9 +6,6 @@
 
 📍 Trichy, Tamil Nadu, India &nbsp;|&nbsp; 🎓 B.Tech – Artificial Intelligence and Data Science (2026) &nbsp;|&nbsp; 💼 10 Months Experience
 
-[![GitHub](https://img.shields.io/badge/GitHub-vivetha978611--code-181717?style=for-the-badge&logo=github)](https://github.com/vivetha978611-code)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL_HERE)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
 
 </div>
 
@@ -69,10 +66,6 @@ I am a passionate **Software Developer** with hands-on experience in developing 
 - Employee Management & Attendance Management
 - Leave Management & Payroll Management
 
-### 4. Customer Onboarding Bank Application
-> *(Add your tech stack and key features here—e.g., KYC verification, document upload, account setup workflow)*
-
----
 
 ## 🎓 Education
 
